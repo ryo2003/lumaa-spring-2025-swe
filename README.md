@@ -147,3 +147,4 @@ My expected monthly salary is in the range of $3500 - $4500.
 
 - **Security:**  
   Make sure to replace placeholder values (like `JWT_SECRET`) with secure values before deploying to production.
+Copy each .env.example to .env in its own directory. Supply a local database URL and unique JWT secret before startup.
